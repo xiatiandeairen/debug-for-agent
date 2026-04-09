@@ -1,0 +1,16 @@
+{
+  "name": "debug",
+  "version": "0.1.0",
+  "description": "Structured debugging workflow for Claude Code. Guides AI through systematic diagnosis with 4-dimension classification, 3-layer hypothesis convergence, and real-time session documentation.",
+  "author": {
+    "name": "taoxia"
+  },
+  "license": "MIT",
+  "keywords": [
+    "debug",
+    "diagnosis",
+    "hypothesis",
+    "verification",
+    "structured-debugging"
+  ]
+}
